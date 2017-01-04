@@ -7,17 +7,17 @@ Feel free to [create your theme](https://github.com/xcatliu/simplemde-theme-base
 3. Use this format:
 
 ```md
-### [Theme title](https://github.link.of.your.theme)
+### Theme Title | [GitHub](https://github.link.of.your.theme) | [Demo](http://link.to.the.demo)
 
-[![Screenshot of SimpleMDE Theme XXX](https://url.of.the.screenshot.png)](http://link.to.the.demo)
+![Screenshot of SimpleMDE Theme XXX](https://url.of.the.screenshot.png)
 ```
 
 ## List of themes
 
-### [Base](https://github.com/xcatliu/simplemde-theme-base)
+### Base | [GitHub](https://github.com/xcatliu/simplemde-theme-base) | [Demo](http://simplemde-theme-base.mazimd.com/)
 
-[![Screenshot of SimpleMDE Theme Base](https://raw.githubusercontent.com/xcatliu/simplemde-theme-base/master/docs/screenshot.png)](http://simplemde-theme-base.xcatliu.com/)
+![Screenshot of SimpleMDE Theme Base](https://raw.githubusercontent.com/xcatliu/simplemde-theme-base/master/docs/screenshot.png)
 
-### [Dark](https://github.com/xcatliu/simplemde-theme-dark)
+### Dark | [GitHub](https://github.com/xcatliu/simplemde-theme-dark) | [Demo](http://simplemde-theme-dark.mazimd.com/)
 
-[![Screenshot of SimpleMDE Theme Dark](https://raw.githubusercontent.com/xcatliu/simplemde-theme-dark/master/docs/screenshot.png)](http://simplemde-theme-dark.xcatliu.com/)
+![Screenshot of SimpleMDE Theme Dark](https://raw.githubusercontent.com/xcatliu/simplemde-theme-dark/master/docs/screenshot.png)
