@@ -9,9 +9,11 @@ Feel free to [create your theme](https://github.com/xcatliu/simplemde-theme-base
 ```md
 ### [Theme title](https://github.link.of.your.theme)
 
-![Screenshot](https://url.of.the.screenshot.png)
+![Screenshot of SimpleMDE Theme XXX](https://url.of.the.screenshot.png)
 ```
 
 ## List of themes
 
 ### [Base](https://github.com/xcatliu/simplemde-theme-base)
+
+![Screenshot of SimpleMDE Theme Base](https://raw.githubusercontent.com/xcatliu/simplemde-theme-base/master/docs/simplemde-theme-base.png)
