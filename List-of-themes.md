@@ -17,3 +17,7 @@ Feel free to [create your theme](https://github.com/xcatliu/simplemde-theme-base
 ### [Base](https://github.com/xcatliu/simplemde-theme-base)
 
 [![Screenshot of SimpleMDE Theme Base](https://raw.githubusercontent.com/xcatliu/simplemde-theme-base/master/docs/screenshot.png)](http://simplemde-theme-base.xcatliu.com/)
+
+### [Dark](https://github.com/xcatliu/simplemde-theme-dark)
+
+[![Screenshot of SimpleMDE Theme Dark](https://raw.githubusercontent.com/xcatliu/simplemde-theme-dark/master/docs/screenshot.png)](http://simplemde-theme-dark.xcatliu.com/)
