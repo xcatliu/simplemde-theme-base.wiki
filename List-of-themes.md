@@ -1,4 +1,4 @@
-This page lists all the themes for SimpleMDE Markdown Editor.
+This page lists all the themes for [SimpleMDE Markdown Editor](https://simplemde.com/).
 
 Feel free to [create your theme](https://github.com/xcatliu/simplemde-theme-base#create-your-theme) and add it to the list, but please do follow the rules:
 
