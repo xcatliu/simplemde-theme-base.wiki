@@ -1,0 +1,17 @@
+This page lists all the themes for SimpleMDE Markdown Editor.
+
+Feel free to create your own theme and add it to the list, but please do follow the rules:
+
+1. Keep the list in **alphabetical order**
+2. **Upload a screenshot** of your theme, **with size: 1024 * 600**
+3. Use this format:
+
+```md
+### [Theme title](https://github.link.of.your.theme)
+
+![Screenshot](https://url.of.the.screenshot.png)
+```
+
+## List of themes
+
+### [Base](https://github.com/xcatliu/simplemde-theme-base)
