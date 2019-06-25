@@ -12,7 +12,7 @@ Feel free to [create your theme](https://github.com/xcatliu/simplemde-theme-base
 ![Screenshot of SimpleMDE Theme XXX](https://url.of.the.screenshot.png)
 ```
 
-## List of themes
+## List of Themes
 
 ### Base | [GitHub](https://github.com/xcatliu/simplemde-theme-base) | [Demo](http://simplemde-theme-base.mazimd.com/)
 
