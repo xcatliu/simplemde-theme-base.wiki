@@ -22,6 +22,6 @@ Feel free to [create your theme](https://github.com/xcatliu/simplemde-theme-base
 
 ![Screenshot of SimpleMDE Theme Dark](https://raw.githubusercontent.com/xcatliu/simplemde-theme-dark/master/docs/screenshot.png)
 
-### Bootstrap Dark | [GitHub](https://github.com/CoffeePerry/simplemde-theme-bootstrap-dark)
+### Dark (Bootstrap) | [GitHub](https://github.com/CoffeePerry/simplemde-theme-bootstrap-dark) | [Demo](https://coffeeperry.github.io/simplemde-theme-bootstrap-dark/)
 
 ![Screenshot of SimpleMDE Theme Bootstrap Dark](https://raw.githubusercontent.com/CoffeePerry/simplemde-theme-bootstrap-dark/master/docs/screenshot.png)
